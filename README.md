@@ -20,4 +20,8 @@ Open http://127.0.0.1:4873. Run `npm run check` for syntax checks or `npm run te
 
 Import this repository in Vercel. The included `vercel.json` selects the static `dist` directory and runs syntax checks. No environment variables are needed. GitHub pushes can automatically deploy after connecting the repository to the Vercel project.
 
+## Usage disclosure
+
+`/usage/` contains a public, manually maintained adoption and measurement disclosure. It distinguishes the builder-reported count of confirmed external users from an unavailable analytics-derived monthly active-user count. It is not an analytics dashboard. Update the page when the project's adoption or measurement method changes.
+
 Known limits: native QMS only; no token indexer or account transaction history. Failed transaction receipts do not reveal an exact revert reason. Public RPC is rate limited. No automatic polling. The site is not affiliated with QMS.
