@@ -1,0 +1,12 @@
+{
+  "name": "qms-compass",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Independent bilingual QMS Testnet helper",
+  "scripts": {
+    "dev": "node preview.mjs",
+    "check": "node --check dist/app.js && node --check dist/i18n.js",
+    "test:live": "node verify.mjs"
+  },
+  "engines": { "node": ">=22" }
+}
